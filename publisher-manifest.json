@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "be9d1208448b2f23a9e63309",
+  "owner": "yjjocltc",
+  "repo": "page-190ef614cf20f28a50874c75",
+  "title": "唯云四杰(Imm)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "190ef614cf20f28a50874c75",
+      "a": "唯云四杰(Imm)",
+      "b": "2027官方最新地址导航",
+      "entity": "唯云四杰(Imm)",
+      "brand": "唯云四杰(Imm)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ecc67dee1ae6ea3ede29fa0947788eda728071971c11a4374e563655aa09e662",
+      "content": {
+        "primary_entity": "唯云四杰(Imm)",
+        "keyword1": "唯云四杰(Imm)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据常用设备选择对应客户端，配置订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "设备与客户端匹配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，完成订阅配置即可开始连接。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，唯云四杰(Imm)提供基础版、旗舰版与团队版三档订阅，分别适合轻度使用、多设备日常以及团队共享场景。基础版每月 100GB 流量，支持 3 台设备在线；旗舰版每月 300GB，支持 5 台设备，并带 IPLC 专线游戏加速与优先工单支持；团队版每月 1000GB，支持 20 台设备与 VIP 专属高带宽节点。按年支付更省，选择与设备数量和流量匹配的档位即可。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三方面入手，更容易选到合适档位。",
+          "AI_FEATURES_TITLE": "套餐选择参考维度",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线，按常用设备数选档。",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB 流量分档，旗舰版及以上侧重流媒体与游戏加速。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TITLE_2": "按流量与用途选",
+          "AI_FEATURE_TITLE_3": "按订阅周期选",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "唯云四杰(Imm)面向需要多地区网络连接的用户，提供基础版、旗舰版与团队版三档订阅。根据设备数量与每月流量需求选择档位，再按客户端文档完成订阅导入，即可在对应设备上使用。",
+          "AI_HERO_SUBTITLE": "三档订阅适配不同设备与流量需求",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付方案相比月付更省",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备以内、月流量 100GB 的轻度使用；旗舰版面向 5 台设备与流媒体、游戏加速需求；团队版提供 20 台设备与 1000GB 流量，适合小型团队。三档均可年付，分别约 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐档位对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数量与每月流量，在基础版、旗舰版、团队版之间选择档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认系统、客户端类型与设备数量是否匹配。",
+          "AI_STEP_TEXT_3": "参考对应客户端的配置文档导入订阅信息，保存后连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐档位",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "唯云四杰多档订阅",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "唯云四杰(Imm) 支持哪些设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。超出数量可能无法连接，升级套餐可增加设备额度。",
+          "AI_FAQ_QUESTION_2": "订阅流量用完后怎么办？",
+          "AI_FAQ_ANSWER_2": "套餐流量按月重置，基础版每月 100GB、旗舰版每月 300GB、团队版每月 1000GB。若经常用尽，可考虑升级到更高流量套餐。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线节点，针对游戏加速和稳定连接优化，同时提供全节点原生流媒体解锁，适合对延迟敏感的使用场景。",
+          "AI_FAQ_QUESTION_4": "按年付和按月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "按年付价格更低，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。按月付则分别为 ¥15、¥35、¥85，可按使用周期灵活选择。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "在对应客户端中找到订阅导入入口，填入服务提供的订阅链接，保存后选择节点即可。具体步骤可参考客户端的配置文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mulanxb.com",
+    "host": "mulanxb.com"
+  },
+  "file_hashes": {
+    "index.html": "651b26ebcae06787910f9e7bbc980cc7a371d504a3b9ed3ef83ecfbaabb18600",
+    "sitemap.xml": "5790abfa2a6de136d2857918c6d440e3f66b9cbf9c31add3db0ebc1a308ac719",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9509ee592e1a386cd8e794861af2d403673783c5fda1b6ab14f6fd3955b0e22f",
+    "robots.txt": "726f5b5883d00bca89a6ae3fae62c97ada5d2e8274411843b34f0f0874132b75",
+    "6d77be84c25edd4837074eef7f6a1b2b.txt": "51322bb67f82d787926d000b0a586573bdfd43ab5a643aeffe4e0130dbf668c7"
+  },
+  "revision": "5de5704497dd1cd4b674818a2ae5925edfc7b600ecaff04fe8b64812ea732d2d"
+}
